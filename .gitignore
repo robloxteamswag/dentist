@@ -1,0 +1,14 @@
+# ---- runtime DATA — never commit (contains patient info, accounts, photos) ----
+db.json
+uploads/
+
+# ---- python ----
+__pycache__/
+*.pyc
+*.pyo
+
+# ---- os / editor cruft ----
+Thumbs.db
+.DS_Store
+.vscode/
+*.swp

@@ -1,0 +1,441 @@
+{
+  "users": [
+    {
+      "id": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+      "name": "dr",
+      "role": "admin",
+      "color": "#0ea5a4",
+      "createdAt": "2026-06-27T05:13:33.925986+00:00",
+      "pwsalt": "3f025e7023034ff4de699ae155510c1e",
+      "pwhash": "e8c28876281765ce39f0c9377b1de21cd859c130093d8d38e7831c289ff8e105"
+    },
+    {
+      "id": "u1",
+      "name": "Sarah",
+      "role": "member",
+      "color": "#6366f1",
+      "createdAt": "2026-06-26T07:31:00-04:00"
+    },
+    {
+      "id": "u2",
+      "name": "Maria",
+      "role": "member",
+      "color": "#f59e0b",
+      "createdAt": "2026-06-26T07:32:00-04:00"
+    },
+    {
+      "id": "u3",
+      "name": "Jess",
+      "role": "member",
+      "color": "#ec4899",
+      "createdAt": "2026-06-26T07:33:00-04:00"
+    },
+    {
+      "id": "u4",
+      "name": "Tony",
+      "role": "member",
+      "color": "#10b981",
+      "createdAt": "2026-06-26T07:34:00-04:00"
+    },
+    {
+      "id": "u5",
+      "name": "Dr. Kim",
+      "role": "member",
+      "color": "#ef4444",
+      "createdAt": "2026-06-26T07:35:00-04:00"
+    },
+    {
+      "id": "u6",
+      "name": "Brianna",
+      "role": "member",
+      "color": "#3b82f6",
+      "createdAt": "2026-06-26T07:36:00-04:00"
+    },
+    {
+      "id": "e73bd4b7-8ca5-429f-9e15-34fa93fa695d",
+      "name": "test",
+      "role": "member",
+      "color": "#8b5cf6",
+      "pwsalt": "89db3a12d6a74b2b6e75aaad303d8671",
+      "pwhash": "88bd307fb093dcf309172dc25c227ddd380bbe77ab7005fcd9206e876c8cc219",
+      "createdAt": "2026-06-27T08:21:28.718321+00:00"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "text": "Heavy morning - 3 new patients before noon. Let's keep rooms turning over.",
+      "author": "u1",
+      "createdAt": "2026-06-26T07:42:00-04:00",
+      "date": "2026-06-26",
+      "liked": false,
+      "replies": [
+        {
+          "id": "0460f9bd-f8fc-4030-9741-21f148150096",
+          "author": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+          "text": "OH YEA I FORGOT ABOUT THIS",
+          "createdAt": "2026-06-27T05:50:27.650673+00:00"
+        }
+      ],
+      "order": 0,
+      "thumbs": [],
+      "task": false,
+      "done": [],
+      "depts": [],
+      "pinned": false
+    },
+    {
+      "id": "n2",
+      "text": "Mrs. Johnson (10am crown prep) gets really anxious \u2014 go slow and explain everything \ud83d\udc99",
+      "author": "u2",
+      "createdAt": "2026-06-26T07:48:00-04:00",
+      "date": "2026-06-26",
+      "liked": false,
+      "replies": [
+        {
+          "id": "r1",
+          "author": "u1",
+          "text": "I'll seat her in room 1, it's quieter.",
+          "createdAt": "2026-06-26T07:50:00-04:00"
+        },
+        {
+          "id": "r2",
+          "author": "u4",
+          "text": "Good call \ud83d\udc4d",
+          "createdAt": "2026-06-26T07:52:00-04:00"
+        }
+      ],
+      "order": 9,
+      "thumbs": [
+        "u1",
+        "2374274d-e87f-4dc4-87b7-5c4e9100cd2f"
+      ],
+      "task": false,
+      "done": [],
+      "depts": [],
+      "pinned": false
+    },
+    {
+      "id": "n3",
+      "text": "Room 2 suction is weak again. Repair tech coming between 1\u20133pm.",
+      "author": "u4",
+      "createdAt": "2026-06-26T07:51:00-04:00",
+      "date": "2026-06-26",
+      "liked": false,
+      "replies": [],
+      "order": 8,
+      "thumbs": [],
+      "task": false,
+      "done": [],
+      "depts": [],
+      "pinned": false
+    },
+    {
+      "id": "n4",
+      "text": "Down to 2 size-2 sensors. Reordering today \u2014 handle with care!",
+      "author": "u3",
+      "createdAt": "2026-06-26T07:55:00-04:00",
+      "date": "2026-06-26",
+      "liked": false,
+      "replies": [],
+      "order": 7,
+      "thumbs": [],
+      "task": false,
+      "done": [],
+      "depts": [],
+      "pinned": false
+    },
+    {
+      "id": "n5",
+      "text": "New check-in flow starts today. Front desk: use the iPad, not paper.",
+      "author": "u5",
+      "createdAt": "2026-06-26T08:01:00-04:00",
+      "date": "2026-06-26",
+      "liked": false,
+      "replies": [],
+      "order": 6,
+      "thumbs": [],
+      "task": false,
+      "done": [],
+      "depts": [],
+      "pinned": false
+    },
+    {
+      "id": "n6",
+      "text": "Henry Schein rep is bringing lunch at 12:30 \ud83c\udf89",
+      "author": "u6",
+      "createdAt": "2026-06-26T08:03:00-04:00",
+      "date": "2026-06-26",
+      "liked": false,
+      "replies": [],
+      "order": 4,
+      "thumbs": [],
+      "task": false,
+      "done": [],
+      "depts": [],
+      "pinned": false
+    },
+    {
+      "id": "n7",
+      "text": "2pm crown \u2014 insurance verification still pending, chasing it now.",
+      "author": "u2",
+      "createdAt": "2026-06-26T08:06:00-04:00",
+      "date": "2026-06-26",
+      "liked": false,
+      "replies": [],
+      "order": 3,
+      "thumbs": [],
+      "task": false,
+      "done": [],
+      "depts": [],
+      "pinned": false
+    },
+    {
+      "id": "n8",
+      "text": "Great job yesterday everyone \u2014 finished on time every block \ud83d\ude4c",
+      "author": "u1",
+      "createdAt": "2026-06-26T08:09:00-04:00",
+      "date": "2026-06-26",
+      "liked": true,
+      "replies": [],
+      "order": 2,
+      "thumbs": [
+        "u1"
+      ],
+      "task": false,
+      "done": [],
+      "depts": [],
+      "pinned": false
+    },
+    {
+      "id": "1b3a0241-aca8-45c5-b60a-91f7f759aa32",
+      "text": "xzXZ",
+      "author": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+      "date": "2026-06-27",
+      "liked": false,
+      "replies": [],
+      "order": 0,
+      "createdAt": "2026-06-27T05:50:15.469278+00:00",
+      "thumbs": [],
+      "task": false,
+      "done": [],
+      "depts": [],
+      "pinned": false
+    },
+    {
+      "id": "6abc063a-4229-438e-ac12-1138d379d7c6",
+      "text": "xzxaX",
+      "author": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+      "date": "2026-06-27",
+      "liked": false,
+      "replies": [],
+      "order": 1,
+      "createdAt": "2026-06-27T05:50:17.105523+00:00",
+      "thumbs": [],
+      "task": false,
+      "done": [],
+      "depts": [],
+      "pinned": false
+    },
+    {
+      "id": "5bc16cc5-1758-4e2a-8ce5-c6623252de08",
+      "text": "asdsadsad",
+      "author": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+      "date": "2026-06-26",
+      "liked": false,
+      "replies": [],
+      "order": 1,
+      "createdAt": "2026-06-27T06:14:59.701937+00:00",
+      "thumbs": [],
+      "task": false,
+      "done": [],
+      "depts": [],
+      "pinned": false
+    },
+    {
+      "id": "abc19e9b-d1ff-4706-87cc-7c36864ba839",
+      "text": "procedure code make sure you did this blah blah",
+      "author": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+      "date": "2026-06-26",
+      "liked": false,
+      "replies": [],
+      "order": 5,
+      "createdAt": "2026-06-27T06:15:27.792466+00:00",
+      "thumbs": [],
+      "task": false,
+      "done": [],
+      "depts": [],
+      "pinned": false
+    },
+    {
+      "id": "30498007-1e25-41ec-abf0-ef341e12d24a",
+      "text": "Restock hygiene bay before first patient",
+      "author": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+      "date": "2026-06-26",
+      "thumbs": [
+        "2374274d-e87f-4dc4-87b7-5c4e9100cd2f"
+      ],
+      "replies": [],
+      "order": -1,
+      "task": true,
+      "done": [
+        "u1",
+        "u2"
+      ],
+      "depts": [
+        "Hygiene",
+        "Back Office"
+      ],
+      "createdAt": "2026-06-27T06:27:34.950014+00:00",
+      "pinned": false
+    },
+    {
+      "id": "34085eaf-aeab-4c75-abd0-b2e7d786569b",
+      "text": "tuesday scheudle is empty from 8-10pm",
+      "author": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+      "date": "2026-06-26",
+      "thumbs": [],
+      "replies": [],
+      "order": -2,
+      "task": false,
+      "done": [],
+      "depts": [
+        "Front Office"
+      ],
+      "createdAt": "2026-06-27T06:35:01.761591+00:00",
+      "pinned": false
+    }
+  ],
+  "items": [
+    {
+      "id": "74628af9-f9db-4b8b-a4e8-c08054ea52d3",
+      "date": "2026-06-24",
+      "time": "14:30",
+      "end": "15:15",
+      "text": "OPEN slot 2:30 - let's fill it (call the waitlist)",
+      "author": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+      "recur": true,
+      "filled": true,
+      "createdAt": "2026-06-27T06:52:52.320978+00:00",
+      "thumbs": [],
+      "replies": [],
+      "purpose": ""
+    },
+    {
+      "id": "e757f357-0037-4f15-a351-dd685c6e4142",
+      "date": "2026-06-24",
+      "time": "",
+      "end": "",
+      "text": "Patient bday: Mr. Diaz turns 60 Sat - call him a few days before ??",
+      "author": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+      "recur": true,
+      "filled": true,
+      "createdAt": "2026-06-27T06:52:52.327185+00:00",
+      "thumbs": [],
+      "replies": [],
+      "purpose": ""
+    },
+    {
+      "id": "c3d69158-beb2-4451-a2a9-2d02bcb2426b",
+      "date": "2026-06-27",
+      "time": "06:00",
+      "end": "",
+      "text": "hey",
+      "author": "e73bd4b7-8ca5-429f-9e15-34fa93fa695d",
+      "recur": false,
+      "filled": false,
+      "createdAt": "2026-06-27T08:29:16.839919+00:00",
+      "thumbs": [],
+      "replies": [],
+      "purpose": ""
+    }
+  ],
+  "training": [
+    {
+      "id": "2168a206-fc6f-4e51-8c58-8ebe59a249c3",
+      "title": "watch this",
+      "link": "https://drive.google.com/file/d/1DWyiIB_PcjwY6OTnAa_rZSJVLEEsgXJ8/view?usp=sharing",
+      "description": "important",
+      "author": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+      "views": [
+        {
+          "userId": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+          "at": "2026-06-27T05:14:33.432364+00:00"
+        }
+      ],
+      "createdAt": "2026-06-27T05:14:31.508815+00:00",
+      "takeaways": []
+    },
+    {
+      "id": "t1",
+      "title": "New patient check-in flow",
+      "link": "https://drive.google.com/file/d/EXAMPLE1/view",
+      "description": "Front desk: how to check patients in on the iPad. ~3 min.",
+      "author": "u4",
+      "views": [
+        {
+          "userId": "u1",
+          "at": "2026-06-26T08:10:00-04:00"
+        },
+        {
+          "userId": "u2",
+          "at": "2026-06-26T08:12:00-04:00"
+        },
+        {
+          "userId": "u3",
+          "at": "2026-06-26T08:20:00-04:00"
+        }
+      ],
+      "createdAt": "2026-06-25T16:00:00-04:00",
+      "takeaways": []
+    },
+    {
+      "id": "t2",
+      "title": "Sterilization protocol refresher",
+      "link": "https://drive.google.com/file/d/EXAMPLE2/view",
+      "description": "Quick refresher on instrument sterilization steps.",
+      "author": "u5",
+      "views": [
+        {
+          "userId": "u1",
+          "at": "2026-06-26T08:15:00-04:00"
+        }
+      ],
+      "createdAt": "2026-06-25T16:30:00-04:00",
+      "takeaways": []
+    },
+    {
+      "id": "cb9ad06d-de6d-428f-913d-67a367916fdb",
+      "title": "about teeth",
+      "link": "https://drive.google.com/file/d/1DWyiIB_PcjwY6OTnAa_rZSJVLEEsgXJ8/view?usp=sharing",
+      "description": "important",
+      "author": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+      "views": [
+        {
+          "userId": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+          "at": "2026-06-27T05:46:42.707909+00:00"
+        }
+      ],
+      "createdAt": "2026-06-27T05:31:13.354604+00:00",
+      "takeaways": []
+    }
+  ],
+  "sessions": {
+    "fecd132cf352b7d1681ba568de2f2c2dbc4b3483058d0638": {
+      "userId": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+      "createdAt": "2026-06-27T07:17:10.885336+00:00"
+    },
+    "22145d212055172ef989daa78aab54f24fca02dc9820d1fe": {
+      "userId": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+      "createdAt": "2026-06-27T09:03:58.437825+00:00"
+    },
+    "da526500dbaf53cfc988b4b8a7216bcf0b146bb0c2c39af6": {
+      "userId": "e73bd4b7-8ca5-429f-9e15-34fa93fa695d",
+      "createdAt": "2026-06-27T14:30:29.403969+00:00"
+    },
+    "636560bb30fa26d96544eac757ebbd4c7d588edd6f31ba6b": {
+      "userId": "2374274d-e87f-4dc4-87b7-5c4e9100cd2f",
+      "createdAt": "2026-06-27T14:51:43.313987+00:00"
+    }
+  }
+}
